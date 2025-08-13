@@ -1,0 +1,241 @@
+//@import "common";
+
+@media all and (max-width: 1199px) {
+    .ys-side {
+      width: auto;
+      height: calc(100vh - 50px);
+  
+      li {
+        a {
+          height: 32px;
+          line-height: 32px;
+          font-size: 14px;
+          padding: 0 16px;
+        }
+  
+        i {
+          display: none;
+        }
+      }
+    }
+    .cont-hear, .cont-head {
+      padding: 10px 10px 0;
+    }
+    .pt60 {
+      padding-top: 50px;
+    }
+    .top0-left156 {
+      top: -16px;
+  
+    }
+  
+    .dialog-little {
+      width: 242px;
+    }
+    .dialog {
+      //top: 48px !important;
+      .dialog-home-list {
+        padding: 0 16px 14px;
+        text-align: left;
+  
+        a {
+          width: 104px;
+          height: 32px;
+          font-size: 12px;
+          line-height: 32px;
+        }
+      }
+    }
+    .dialog-middle {
+      min-width: auto;
+    }
+    .ys-side .ys-side-bottom .dialog-home-list {
+      width: 320px;
+    }
+    .left0-w-max {
+      left: 0;
+      width: 100%;
+      top: 0;
+    }
+    .bottom0-left156 {
+      top: auto !important;
+      bottom: -12px;
+    }
+    .pt50 {
+      padding-top: 60px;
+    }
+    .detail-base {
+      li {
+        //max-width: 100%;
+        width: 46%;
+  
+        .detail-labels {
+          width: calc(92% - 83px);
+  
+          li {
+            width: auto;
+          }
+        }
+  
+        .pos {
+          right: 16px;
+        }
+      }
+    }
+  
+    .goods-edit-cont-table, .order-list-cont {
+      min-width: auto;
+    }
+    .details-box {
+      .address {
+        width: auto;
+      }
+    }
+    .list-null-box {
+      top: 192px;
+      left: 78px;
+    }
+    .description-box .detail-explain {
+      width: calc(100% - 300px);
+    }
+    .description-box-main .editor-box {
+      display: inline-block;
+      width: calc(100% - 300px);
+      vertical-align: top;
+    }
+  
+    .select-range .detail-warning li .txt {
+      height: 30px;
+      line-height: 30px;
+    }
+    .select-range .detail-warning li a {
+      line-height: 1;
+  
+      &:hover {
+        overflow: hidden;
+      }
+    }
+    .pop .cont-table {
+      height: 0;
+    }
+    .height-max {
+      height: calc(100vh - 156px);
+    }
+    .height-middle {
+      height: calc(100vh - 204px);
+    }
+    .pop-minh650 {
+      min-height: 590px;
+    }
+    .pop-maxh720 {
+      max-height: 590px;
+    }
+    .pop-body {
+      max-height: 500px;
+    }
+    .goods-detail-box {
+      width: auto;
+    }
+    .carousel .bigImg {
+      height: 400px;
+    }
+    .carousel .bigImg img {
+      width: 400px;
+    }
+    .goods-detail-right dt {
+      width: auto;
+    }
+  
+    .goods-detail-right .shop-goods-cost {
+      .price-info {
+        padding-left: 60px;
+  
+        .tit {
+          width: 60px;
+          margin-left: -60px;
+        }
+      }
+    }
+    .goods-detail-right .goods-cost-list {
+      padding-left: 60px;
+    }
+    .goods-detail-right .buy-num {
+      width: auto;
+    }
+    .goods-detail-right .buy-num .list-info {
+      width: 430px;
+    }
+    .goods-detail-right .norms .specifications {
+      padding: 2px 12px;
+    }
+    .pop-attr-body {
+      height: 200px;
+    }
+    .select-multiple-box {
+      height: 32px;
+      line-height: 32px;
+  
+      .select-selection-multiple {
+  
+        .select-selection-rendered {
+          min-height: 32px;
+  
+          li {
+            height: 24px;
+            line-height: 22px;
+          }
+        }
+      }
+    }
+  }
+  
+  @media all and (max-width: 1366px) {
+  
+    .pop .cont-table {
+      max-height: 340px;
+      min-height: 200px;
+    }
+    .list-null-box {
+      top: 60px;
+    }
+  
+  
+    .no-por {
+      position: relative;
+      top: auto !important;
+      left: 0 !important;
+    }
+    .pop-body .tree-box {
+      min-height: 200px;
+      max-height: 400px;
+      height: auto;
+    }
+  
+    //.detail-base {
+    //  li {
+    //    .search-size-max, .range-size-max {
+    //
+    //      width: calc(92% - 90px);
+    //    }
+    //  }
+    //}
+    .pop-head {
+      line-height: 52px;
+    }
+    .pop-body {
+      max-height: 540px;
+    }
+    .cont-page {
+      padding: 10px 0;
+    }
+  
+    //.detail-list li{
+    //  width: 46%;
+    //}
+    //.pop-attr-body {
+    //  height: 300px;
+    //}
+  
+  }
+  
+  

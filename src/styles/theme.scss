@@ -1,0 +1,64 @@
+// 默认颜色
+:root {
+  --color: #20ade5;
+  --color-active: #4dbdea;
+  --color-hint: #FF3838;
+  //页面线条颜色
+  --border-deep: #DDDDDD;
+  --border-middle: #EEEEEE;
+  --border-light: #fcfcfc;
+  //页面文字颜色
+  --font-title: #333;
+  --font-normal: #666;
+  --font-tips: #999;
+  --font-high: #FF3838;
+  // 用于时间、普通按钮不可点状态、提示文字、灰色icon等
+  --disabled: #b3b3b3;
+  //背景色
+  --bg-color: #fDDDDDD;
+  //其他相关配色
+  --btn-color: #ffb919;
+  --orangey-red: #ff3838;
+  --orange: #ffb67a;
+  --orange-hover: #cc9e38;
+  --orange-red: rgba(255, 99, 80, 0.9);
+  --font-green: #4db814;
+}
+
+
+//项目样式公共变量
+$blue: #3399FF !default;
+$main: #20ade5 !default;
+$bd-blue: #7cbeff !default;
+$blue-tag: #c9e5ff !default;
+$border-blue: #50bae5;
+$projection-main: #c4e2ff;
+$hover-main: #f0fbff;
+$tab-bd-active: #9ecfff;
+$tab-bd-hover: #74d7ff;
+$tab-bg: #c0edff;
+$bg-blue: #F1F8FF;
+
+$black: #1a1a1a !default;
+$bd: #e3e3e3 !default;
+$bg-main: #F3F7FA !default;
+$border-color-light: #f5f5f5 !default;
+$border-gray: #b3b3b3 !default;
+$gray72: #727B83;
+$bg-fc: #fcfcfc;
+$gray3: #333;
+$gray6: #666;
+$gray9: #999;
+$bg3: #f3f3f3;
+$bg4: #f4f4f4;
+$bg5: #f5f5f5;
+$red: #fe0000;
+$white: #fff;
+$red-hover: #ee0000;
+$shadow-gray: #C7CDD2;
+$rk-red: #FF3838;
+$rk-orange: #FF781E;
+;
+$rk-yellow: #FFCA1A;
+//用于时间、普通按钮不可点状态、提示文字、灰色icon等
+$color-disabled: #d2d2d2;

@@ -1,0 +1,465 @@
+@import "theme";
+
+.retail-order-page-box {
+  padding: 16px;
+
+  .ope-box {
+    padding-bottom: 16px;
+    text-align: right;
+
+    span {
+      font-size: 14px;
+      color: $main;
+      cursor: pointer;
+
+    }
+  }
+
+  .statistics-box-wrap {
+    .statistics-box-head-wrap {
+      padding: 12px;
+      border: 1px solid $bd;
+    }
+
+    .statistics-box-body-wrap {
+      padding: 12px;
+      border: 1px solid $bd;
+      border-top: 0 none;
+    }
+
+    .statistics-box-body-head-wrap {
+      .select-box {
+        width: 160px;
+        padding: 0;
+      }
+    }
+
+    .statistics-box-body-main-wrap {
+      display: flex;
+      padding: 16px 0;
+
+      .statistics-item-box {
+        flex: 1;
+        display: flex;
+        align-content: center;
+        align-items: center;
+        justify-content: center;
+
+        .main-box {
+          cursor: pointer;
+          text-align: center;
+
+          .num {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 16px;
+          }
+
+          .title {
+            font-size: 12px;
+            color: $gray9;
+
+          }
+        }
+      }
+    }
+
+    .statistics-box-foot-wrap {
+      padding-top: 28px;
+      text-align: center;
+    }
+  }
+}
+
+
+.retail-order-pop-max-box {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  z-index: 10;
+
+  .retail-order-pop-max-head-box {
+    height: 52px;
+    line-height: 50px;
+    background: $main;
+    box-shadow: 0 2px 8px 0 rgba(0, 0, 0, 0.15);
+    width: 100%;
+    padding: 0 24px;
+    color: #fff;
+
+    .tilte-box {
+      display: inline-block;
+
+      h2 {
+        font-size: 18px;
+        color: #fff;
+      }
+    }
+
+
+    .close-box {
+      cursor: pointer;
+
+      .iconfont {
+        font-size: 20px;
+        color: #fff;
+
+      }
+    }
+  }
+
+  .retail-order-pop-max-body-box {
+    flex: 1;
+    height: 0;
+    width: 100%;
+
+    .base-info-edit-box {
+      background: #f5f5f5;
+      padding: 12px 0;
+      margin-bottom: 16px;
+
+      .edit-card-select-box {
+        max-width: 444px;
+      }
+    }
+  }
+
+  .retail-order-pop-max-foot-box {
+    width: 100%;
+    min-height: 88px;
+    border-top: 1px solid $bd;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    padding: 0 16px;
+
+    .page-list {
+      align-self: center;
+
+    }
+
+    .left {
+      padding-right: 24px;
+      border-right: 1px solid $bd;
+
+      dt {
+        font-size: 14px;
+        color: $gray3;
+      }
+
+      dd {
+        font-size: 20px;
+        color: $red;
+      }
+    }
+
+    .main {
+      padding: 0 24px;
+      flex: 1;
+
+      .btn {
+        position: relative;
+
+        .txt {
+          position: absolute;
+          top: -12px;
+          right: -12px;
+          border-radius: 50%;
+          width: 24px;
+          height: 24px;
+          background: $red;
+          color: #fff;
+          font-size: 12px;
+          text-align: center;
+          line-height: 24px;
+        }
+      }
+    }
+  }
+
+  .retail-order-pop-max-search-box {
+    padding: 16px 24px;
+    border-bottom: 1px solid $bd;
+
+    .tips-text {
+      display: inline-block;
+      vertical-align: middle;
+      font-size: 12px;
+      color: $gray6;
+      margin-left: 24px;
+
+      i {
+        margin-right: 24px;
+      }
+    }
+  }
+
+  .pop-pay,
+  .pop-pay-success {
+    width: 500px;
+    height: 380px;
+    padding: 24px 16px;
+    display: flex;
+    flex-direction: column;
+    font-size: 12px;
+    border-radius: 4px;
+
+    .result-wrap {
+      text-align: center;
+      border-bottom: 1px solid $bd;
+      padding-bottom: 16px;
+
+      p {
+        font-size: 16px;
+        color: $gray3;
+        margin-top: 8px;
+      }
+    }
+
+    .result-info {
+      padding: 16px 0;
+      flex: 1;
+      line-height: 1.5;
+
+      .item {
+        display: flex;
+        justify-content: space-between;
+        font-size: 16px;
+        color: $gray3;
+
+      }
+    }
+
+    .pay-btn-box {
+      font-size: 0;
+    }
+  }
+
+  .pop-account-box {
+    display: block;
+    width: 700px;
+    font-size: 12px;
+
+    .title-box {
+      font-size: 16px;
+    }
+
+    .tips-box {
+      font-size: 14px;
+
+      span {
+        color: $red;
+      }
+    }
+
+
+    .account-list-box {
+      padding-top: 16px;
+      padding-bottom: 8px;
+      display: flex;
+      flex-wrap: wrap;
+
+      .account-item {
+        width: 200px;
+        height: 100px;
+        padding: 12px;
+        line-height: 1.5;
+        background: #f5f5f5;
+        margin-right: 8px;
+        margin-bottom: 8px;
+        border-radius: 4px;
+        cursor: pointer;
+
+        &:hover,
+        &.active {
+          background: #fff;
+          border: 1px solid $main;
+        }
+
+        dt {
+          font-size: 16px;
+          color: $gray3
+        }
+
+        dd {
+          font-size: 12px;
+          color: $gray3;
+        }
+      }
+    }
+  }
+
+  .pop-wechat-pay-box {
+    display: block;
+
+    .pop-body {
+      padding: 0;
+    }
+
+    .wechat-pay-body {
+      width: 1000px;
+
+      .wechat-pay-body-head {
+        padding: 24px;
+        display: flex;
+        justify-content: space-between;
+        align-content: center;
+        align-items: center;
+        border-bottom: 2px solid $bd;
+
+        .info-box {
+          font-size: 14px;
+          line-height: 2;
+        }
+
+
+        .logo-box {
+          .txt {
+            display: inline-block;
+            vertical-align: middle;
+            font-size: 16px;
+            color: $gray3;
+            position: relative;
+            padding-left: 12px;
+            margin-left: 12px;
+          }
+
+          &:before {
+            content: "";
+            display: inline-block;
+            width: 1px;
+            height: 40px;
+            position: absolute;
+            top: 50%;
+            left: 0;
+            background: $bd;
+          }
+
+        }
+      }
+
+      .wechat-pay-body-main {
+        height: 400px;
+        display: flex;
+        align-items: center;
+        align-content: center;
+        justify-content: center;
+
+        .main-box {
+          text-align: center;
+
+          .tit {
+            font-size: 12px;
+            margin-bottom: 12px;
+          }
+
+          .price {
+            font-size: 16px;
+            color: $red;
+            margin-bottom: 12px;
+          }
+
+          .qrcode-box {
+            display: inline-block;
+            border: 1px solid $bd;
+            width: 160px;
+            height: 160px;
+            padding: 8px;
+            margin-bottom: 8px;
+
+            .img {
+              width: 100%;
+              height: 100%;
+            }
+          }
+        }
+      }
+    }
+  }
+
+
+  .retail-order-list-box {
+    min-height: 500px;
+  }
+
+  .retail-order-row-card {
+    padding: 24px;
+    border-bottom: 1px solid $bd;
+
+    .retail-order-row-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      color: $gray3;
+    }
+
+    .retail-order-row-body {
+      display: flex;
+      justify-content: space-between;
+      align-content: flex-end;
+      align-items: flex-end;
+      margin-top: 16px;
+
+      .goods-list-box {
+        flex: 1;
+        margin-right: 32px;
+        font-size: 0;
+
+        .goods-card {
+          display: inline-block;
+          vertical-align: top;
+          margin-right: 12px;
+          width: 200px;
+          height: 100px;
+          background: #f5f5f5;
+          padding: 12px;
+
+          &:last-child {
+            margin-right: 0;
+          }
+
+          dt {
+            font-size: 16px;
+            font-weight: bold;
+          }
+
+          dd {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            color: $gray6;
+            margin-top: 12px;
+          }
+        }
+      }
+
+      .ope-box {}
+    }
+  }
+
+  .pop-alipay-pay-box {
+    overflow: hidden;
+
+    .alipay-pay-iframe-box {
+      overflow: hidden;
+
+      iframe {
+        margin-top: -115px;
+        overflow: hidden;
+      }
+    }
+  }
+}
+
+.not-setting-tips-box {
+  height: 300px;
+  line-height: 300px;
+  font-size: 16px;
+  color: $gray6;
+  text-align: center;
+}

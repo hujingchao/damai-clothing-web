@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <meta name="renderer" content="webkit">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <link rel="icon" href="<%= BASE_URL %>title.png">
+  <!-- <link rel="icon" href="<%= BASE_URL %>v2/title.png"> -->
+  <title><%= webpackConfig.name %></title>
+  <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/css/bootstrap.min.css" rel="stylesheet"> -->
+  <link rel="stylesheet" type="text/css" media="print" href="<%= BASE_URL %>print-lock.css">
+
+
+  <script>
+
+  </script>
+</head>
+
+<body>
+  <script src="<%= BASE_URL %>jquery.min.js"></script>
+  <div id="app"></div>
+</body>
+
+</html>
+
+<style>
+  /* .el-dialog__body{
+    max-height: 80vh;
+    overflow: auto;
+  } */
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    border-radius: 5px;
+    -webkit-box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.2);
+    background-color: #99a9bf;
+  }
+
+  ::-webkit-scrollbar-track {
+    -webkit-box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    background-color: #d3dce6;
+  }
+
+  .el-autocomplete-suggestion {
+    width: auto !important;
+  }
+</style>

@@ -1,0 +1,43 @@
+{
+    "code": "200",
+    "msg": "success",
+    "data": {
+        "tableId": null,
+        "flowType": null,
+        "workFlowVersionId": "1",
+        "workFlowDef": {
+            "name": "",
+            "publicFlag": 1,
+            "sortNo": 5,
+            "duplicateRemovelFlag": 1,
+            "optionTip": "",
+            "optionNotNull": 0,
+            "status": 1
+        },
+        "directorMaxLevel": 4,
+        "flowPermission": [],
+        "nodeConfig": {
+            "pkId": "sid-start-node",
+            "nodeName": "发起人",
+            "type": 0,
+            "priorityLevel": "",
+            "settype": "",
+            "selectMode": "",
+            "selectRange": "",
+            "examineRoleId": "",
+            "directorLevel": "",
+            "replaceByUp": "",
+            "examineMode": "",
+            "noHanderAction": "",
+            "examineEndType": "",
+            "examineEndRoleId": "",
+            "examineEndDirectorLevel": "",
+            "ccSelfSelectFlag": "",
+            "conditionList": [],
+            "nodeUserList": [],
+            "childNode": null,
+            "conditionNodes": []
+        },
+        "flowType": null
+    }
+}

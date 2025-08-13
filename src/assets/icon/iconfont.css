@@ -1,0 +1,90 @@
+@font-face {
+  font-family: "element-icons"; /* Project id 3156138 */
+  src: url('iconfont.woff2?t=1696925349781') format('woff2'),
+       url('iconfont.woff?t=1696925349781') format('woff'),
+       url('iconfont.ttf?t=1696925349781') format('truetype');
+}
+
+.element-icons {
+  font-family: "element-icons" !important;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.el-icon-shangchuan:before {
+  content: "\e61c";
+}
+
+.el-icon-shouji:before {
+  content: "\e605";
+}
+
+.el-icon-fengxiantishi:before {
+  content: "\e7ce";
+}
+
+.el-icon-genghuan:before {
+  content: "\e646";
+}
+
+.el-icon-dengpao:before {
+  content: "\e8ba";
+}
+
+.el-icon-yincang:before {
+  content: "\e65f";
+}
+
+.el-icon-shangchuantouxiang1-copy:before {
+  content: "\e600";
+}
+
+.el-icon-shangchuantouxiang:before {
+  content: "\e60a";
+}
+
+.el-icon-jieshu:before {
+  content: "\e643";
+}
+
+.el-icon-kaishi:before {
+  content: "\e642";
+}
+
+.el-icon-xieche:before {
+  content: "\e6c8";
+}
+
+.el-icon-filter:before {
+  content: "\e6e9";
+}
+
+.el-icon-money:before {
+  content: "\e645";
+}
+
+.el-icon-submit:before {
+  content: "\e61b";
+}
+
+.el-icon-finish:before {
+  content: "\e654";
+}
+
+.el-icon-feiji:before {
+  content: "\e655";
+}
+
+.el-icon-receive:before {
+  content: "\e62d";
+}
+
+.el-icon-chuku:before {
+  content: "\e601";
+}
+
+.el-icon-audit:before {
+  content: "\e715";
+}
+
